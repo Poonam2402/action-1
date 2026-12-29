@@ -4,7 +4,7 @@ on: push
 
 jobs:
    first-job:
-     run-on: ubuntu-latest
+     runs-on: ubuntu-latest
      steps:
      - name: checkout in repo
        uses: actions/checkout@v6
