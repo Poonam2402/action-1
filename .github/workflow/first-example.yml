@@ -1,0 +1,21 @@
+name: First workflow
+
+on: push
+
+job:
+   first-job:
+     run-on: ubuntu-latest
+     steps:
+     - name: checkout in repo
+       uses: actions/checkout@v6
+     - name: first command to run
+       run: echo "my line to display" 
+
+     - name: List files
+       run: ls 
+
+     - name: display files
+       run: cat README.md
+
+
+
